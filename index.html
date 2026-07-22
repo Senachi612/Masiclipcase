@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSSレイアウト</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wrap">
+        <header class="header01">
+          <h1 class="logo">
+            <a href="#"><img src="images/Logo1.png" alt="ロゴ"></a>
+          </h1>
+            <nav>
+            <ul>
+              <li><a href="#">HOME</a></li>
+              <li><a href="#">ABOUT</a></li>
+              <li><a href="#">CONTACT</a></li>
+            </ul>
+            </nav>
+        </header>
+        <header class="header02">
+                      <div class="main-visual">
+              <picture>
+                <source media="(max-width: 599px)" srcset="images/square.png">
+                <source media="(min-width: 600px)" srcset="images/main-visual.png">
+                <img src="images/main-visual.png" alt="メインビジュアル">
+              </picture>
+            </div>
+        </header>
+    
+        <main>
+          <section class="sec01">
+            <h2>ABOUT</h2>
+            <p>3DCGで制作した架空のリップケースを紹介するサイトです。</p>
+            <p>魔法のステッキをモチーフに、リップを塗る瞬間を「自分に魔法をかける時間」と捉え、メイクの時間を単なる身だしなみではなく、自信やときめきを引き出す体験へと変えることをコンセプトに制作しています。</p>
+          </section>
+
+          <section class="sec02">
+           <h2>CONTENTS</h2>
+          </section>
+
+          <section class="sec03">
+            <div class="container">
+              <img class="default-view" src="images/tuki3_1.png" alt="width=200 height=219">
+              <img src="images/hosi_1.png" alt="">
+              <img src="images/hart_1.png" alt="">
+              <img src="images/square.png" alt="">
+              <img src="images/square.png" alt="">
+              <img src="images/square.png" alt="">
+              </div>
+          </section>
+        </main>
+    
+        <footer>
+            <p>&copy; SampleSite </p>d
+        </footer>
+      </div><!-- #wrap-->
+</body>
+</html>
